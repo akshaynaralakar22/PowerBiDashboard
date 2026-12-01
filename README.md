@@ -88,6 +88,11 @@ You can also view the dashboard screenshots above without installing anything.
 
 ## Author
 
-**Your Name**
+**Akshay Naralakar**
 Data Analyst | Excel · SQL · Power BI · Python
-[LinkedIn](https://www.linkedin.com/) · [GitHub](https://github.com/)
+
+- Email: [naralakarakshay22@gmail.com](mailto:naralakarakshay22@gmail.com)
+- LinkedIn: [akshay-naralakar](https://www.linkedin.com/in/akshay-naralakar-962a47418)
+- Portfolio: [Akshay Data Analyst Portfolio](https://akshaynaralakar22.github.io/Akshay-Data-Analyst-Portfolio/)
+- Python Project: [Retail Sales Analysis](https://github.com/akshaynaralakar22/Retail_Sales_Analysis)
+- GitHub: [akshaynaralakar22](https://github.com/akshaynaralakar22)
